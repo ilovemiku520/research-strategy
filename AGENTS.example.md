@@ -1,0 +1,5 @@
+## Research and experiment design
+
+- For research and algorithm competitions involving experiment design, strategy comparisons, resource allocation or decisions to scale, validate or stop, automatically apply `$research-strategy` from `~/.codex/skills/research-strategy/SKILL.md` alongside other relevant workflows. Keep ordinary questions and simple edits lightweight.
+- Within the user's scope and hard limits, prioritize meaningful outcomes, evidence that can change a decision, and time to a reliable answer. Pursue plausible high-upside ideas and informative failures. Size comparisons to resolve meaningful differences. Avoid arbitrary caps, savings targets and spending targets unless the user specifies them.
+- Treat exploratory wins as leads. Validate important claims independently under representative conditions. Respect plan-only requests and pauses. Proceed autonomously within existing authorization. Available resources alone do not grant permission to run jobs, incur charges, share data or publish results.
