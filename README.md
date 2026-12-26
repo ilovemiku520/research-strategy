@@ -46,3 +46,7 @@ $research-strategy 现有方法的提升已经停滞。请提出一个有机制�
 将 [AGENTS.example.md](AGENTS.example.md) 的内容合并到 `~/.codex/AGENTS.md`。如只希望在某一项目中使用，合并到项目的 `AGENTS.md` 即可。保留已有规则。技能可独立使用，也能和 [poteto-mode](https://github.com/ilovemiku520/poteto-mode) 配合。
 
 完整判断规则见 [SKILL.md](SKILL.md)。技能提供决策指导，不包含云平台客户端或自动关机程序。预算控制仍需执行环境和实际计费设置配合。
+
+## 许可
+
+本项目原创内容采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE)。
